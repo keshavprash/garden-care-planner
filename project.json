@@ -1,0 +1,55 @@
+{
+  "slug": "garden-care-planner",
+  "title": "Garden Care Planner",
+  "desc": "Keep plants healthy with watering reminders.",
+  "color": "#398765",
+  "fields": [
+    [
+      "plant",
+      "Plant",
+      "text",
+      1
+    ],
+    [
+      "location",
+      "Location",
+      "text",
+      1
+    ],
+    [
+      "watered",
+      "Last watered",
+      "date",
+      1
+    ],
+    [
+      "interval",
+      "Water every (days)",
+      "number",
+      1
+    ],
+    [
+      "notes",
+      "Care notes",
+      "text",
+      0
+    ]
+  ],
+  "metrics": [
+    [
+      "Plants",
+      "count",
+      ""
+    ],
+    [
+      "Need water",
+      "water",
+      "watered:interval"
+    ],
+    [
+      "Locations",
+      "unique",
+      "location"
+    ]
+  ]
+}
